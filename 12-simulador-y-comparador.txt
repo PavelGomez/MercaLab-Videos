@@ -1,0 +1,93 @@
+En este video aprendes a usar el Simulador y el Comparador:
+
+dónde escribes los números,
+
+dónde lees el equilibrio y cómo comparas un antes y un después.
+
+Las dos pestañas están en el menú «Mercados» del laboratorio.
+
+El Simulador muestra un mercado en un momento.
+
+El Comparador pone lado a lado un antes y un después.
+
+El Simulador responde:
+
+¿dónde se cruzan la demanda y la oferta, y a qué precio y cantidad?
+
+Arriba eliges el modo. «Práctica» muestra ayudas para leer los
+
+resultados. «Evaluación» las oculta, para que razones sin ellas.
+
+Los números van en cuatro tablas plegadas.
+
+Un parámetro es un número fijo del modelo, como la pendiente de la demanda.
+
+Una variable exógena viene de fuera del mercado, como el ingreso.
+
+Mira primero las ecuaciones efectivas:
+
+la demanda y la oferta con tus números ya reemplazados.
+
+Luego el precio y la cantidad de equilibrio.
+
+Con los valores por defecto, nueve mil doscientos y cinco mil cuatrocientos.
+
+En el gráfico, la demanda es azul,
+
+la oferta es roja y el equilibrio, en verde, está donde se cruzan.
+
+«Restablecer valores por defecto» vuelve al comienzo. «Copiar
+
+enlace a este escenario» guarda tus números en un enlace.
+
+El Comparador responde: si cambia una variable,
+
+¿qué curva se mueve y qué pasa con el equilibrio?
+
+A la izquierda está el escenario base.
+
+A la derecha, la tabla «Valores post-shock».
+
+Un shock es un cambio que llega de fuera del mercado.
+
+Para comparar dos situaciones, cambia un solo valor.
+
+Aquí, las expectativas, Exp, pasan de cero a uno.
+
+La columna «¿Cambió?» lo marca.
+
+Antes de mirar, activa «Resuelve primero».
+
+Escribe el precio y la cantidad que esperas después del cambio, y pulsa «Comprobar».
+
+Lo que no coincide se marca con una equis.
+
+Revisa tu razonamiento: qué curva movió el cambio, y hacia dónde.
+
+Cuando coincida, mira delta pe y delta cu:
+
+cuánto cambiaron el precio y la cantidad, con su signo.
+
+En el gráfico comparado, las curvas de después tienen otro color:
+
+violeta la demanda y naranja la oferta.
+
+El error más común es cambiar dos valores a la vez.
+
+Así no sabes cuál de los dos movió el equilibrio.
+
+Cambia un solo valor por vez, y vuelve al escenario base antes de probar otro.
+
+Quedó bien si lo dices en una frase: qué variable cambió,
+
+qué curva se movió y qué pasó con el precio y la cantidad, con sus números.
+
+Lo que sigue: el video «Excedentes y elasticidad
+
+por tramos» usa estas mismas curvas.
+
+Lo encuentras bajo el título de la pestaña Excedentes.
+
+Para volver a la Trayectoria, usa «Trayectoria 2027», arriba.
+
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.

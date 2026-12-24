@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.113
+En este video aprendes a usar el Simulador y el Comparador:
+
+00:00:04.153 --> 00:00:05.831
+dónde escribes los números,
+
+00:00:05.871 --> 00:00:09.839
+dónde lees el equilibrio y cómo comparas un antes y un después.
+
+00:00:10.320 --> 00:00:14.202
+Las dos pestañas están en el menú «Mercados» del laboratorio.
+
+00:00:14.742 --> 00:00:17.616
+El Simulador muestra un mercado en un momento.
+
+00:00:17.656 --> 00:00:20.974
+El Comparador pone lado a lado un antes y un después.
+
+00:00:21.480 --> 00:00:22.812
+El Simulador responde:
+
+00:00:22.852 --> 00:00:26.989
+¿dónde se cruzan la demanda y la oferta, y a qué precio y cantidad?
+
+00:00:27.529 --> 00:00:31.454
+Arriba eliges el modo. «Práctica» muestra ayudas para leer los
+
+00:00:31.494 --> 00:00:35.546
+resultados. «Evaluación» las oculta, para que razones sin ellas.
+
+00:00:36.086 --> 00:00:38.626
+Los números van en cuatro tablas plegadas.
+
+00:00:38.666 --> 00:00:43.234
+Un parámetro es un número fijo del modelo, como la pendiente de la demanda.
+
+00:00:43.274 --> 00:00:47.228
+Una variable exógena viene de fuera del mercado, como el ingreso.
+
+00:00:47.768 --> 00:00:50.164
+Mira primero las ecuaciones efectivas:
+
+00:00:50.204 --> 00:00:53.690
+la demanda y la oferta con tus números ya reemplazados.
+
+00:00:54.230 --> 00:00:56.969
+Luego el precio y la cantidad de equilibrio.
+
+00:00:57.009 --> 00:01:01.769
+Con los valores por defecto, nueve mil doscientos y cinco mil cuatrocientos.
+
+00:01:02.309 --> 00:01:04.383
+En el gráfico, la demanda es azul,
+
+00:01:04.423 --> 00:01:08.486
+la oferta es roja y el equilibrio, en verde, está donde se cruzan.
+
+00:01:09.026 --> 00:01:12.849
+«Restablecer valores por defecto» vuelve al comienzo. «Copiar
+
+00:01:12.889 --> 00:01:16.458
+enlace a este escenario» guarda tus números en un enlace.
+
+00:01:16.960 --> 00:01:19.773
+El Comparador responde: si cambia una variable,
+
+00:01:19.813 --> 00:01:22.747
+¿qué curva se mueve y qué pasa con el equilibrio?
+
+00:01:23.287 --> 00:01:25.573
+A la izquierda está el escenario base.
+
+00:01:25.613 --> 00:01:28.267
+A la derecha, la tabla «Valores post-shock».
+
+00:01:28.307 --> 00:01:31.512
+Un shock es un cambio que llega de fuera del mercado.
+
+00:01:32.052 --> 00:01:35.387
+Para comparar dos situaciones, cambia un solo valor.
+
+00:01:35.427 --> 00:01:38.568
+Aquí, las expectativas, Exp, pasan de cero a uno.
+
+00:01:38.608 --> 00:01:40.580
+La columna «¿Cambió?» lo marca.
+
+00:01:41.120 --> 00:01:43.730
+Antes de mirar, activa «Resuelve primero».
+
+00:01:43.770 --> 00:01:49.031
+Escribe el precio y la cantidad que esperas después del cambio, y pulsa «Comprobar».
+
+00:01:49.571 --> 00:01:52.253
+Lo que no coincide se marca con una equis.
+
+00:01:52.293 --> 00:01:56.466
+Revisa tu razonamiento: qué curva movió el cambio, y hacia dónde.
+
+00:01:57.006 --> 00:01:59.622
+Cuando coincida, mira delta pe y delta cu:
+
+00:01:59.662 --> 00:02:03.099
+cuánto cambiaron el precio y la cantidad, con su signo.
+
+00:02:03.639 --> 00:02:07.779
+En el gráfico comparado, las curvas de después tienen otro color:
+
+00:02:07.819 --> 00:02:10.287
+violeta la demanda y naranja la oferta.
+
+00:02:10.760 --> 00:02:13.804
+El error más común es cambiar dos valores a la vez.
+
+00:02:13.844 --> 00:02:16.767
+Así no sabes cuál de los dos movió el equilibrio.
+
+00:02:17.307 --> 00:02:22.039
+Cambia un solo valor por vez, y vuelve al escenario base antes de probar otro.
+
+00:02:22.520 --> 00:02:25.998
+Quedó bien si lo dices en una frase: qué variable cambió,
+
+00:02:26.038 --> 00:02:30.627
+qué curva se movió y qué pasó con el precio y la cantidad, con sus números.
+
+00:02:31.120 --> 00:02:34.179
+Lo que sigue: el video «Excedentes y elasticidad
+
+00:02:34.219 --> 00:02:36.504
+por tramos» usa estas mismas curvas.
+
+00:02:36.544 --> 00:02:39.991
+Lo encuentras bajo el título de la pestaña Excedentes.
+
+00:02:40.531 --> 00:02:44.835
+Para volver a la Trayectoria, usa «Trayectoria 2027», arriba.
+
+00:02:44.875 --> 00:02:49.179
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.

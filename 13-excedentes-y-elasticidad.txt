@@ -1,0 +1,101 @@
+En este video aprendes a leer la pestaña Excedentes
+
+y el panel de elasticidad por tramos.
+
+Qué pregunta responde cada uno, qué escribes,
+
+qué miras primero y cómo comparas dos situaciones.
+
+Excedentes está en el menú «Mercados».
+
+El panel de tramos está en el Simulador, más abajo, después de las elasticidades.
+
+Excedentes responde:
+
+¿cuánto ganan los compradores y los vendedores por participar en el mercado?
+
+Escribes cuatro números:
+
+A y B, de la demanda, y C y D, de la oferta.
+
+O pulsas «Sincronizar con Simulador» para traerlos de allá.
+
+Aquí escribimos los valores de ejemplo de la pestaña:
+
+ciento veinte, uno, menos treinta y dos.
+
+Mira primero el precio y la cantidad de equilibrio: cincuenta y setenta.
+
+Luego los excedentes.
+
+El del consumidor es lo que los compradores valoran por sobre lo que pagan:
+
+dos mil cuatrocientos cincuenta.
+
+El del productor es lo que los vendedores reciben por sobre su costo:
+
+mil doscientos veinticinco.
+
+Sumados, son el bienestar total.
+
+Los tres se miden en dinero, como el precio por la cantidad.
+
+En el gráfico, el excedente del consumidor es el área
+
+azul y el del productor, el área verde.
+
+Con «Resuelve primero», los excedentes quedan ocultos hasta que escribas los tuyos.
+
+Para comparar, cambia un solo número.
+
+Si A sube de ciento veinte a ciento cincuenta, la demanda es mayor.
+
+Anota los excedentes antes y después.
+
+El panel «Elasticidad por tramos» usa la demanda del Simulador.
+
+La dibuja en dos tramos: el elástico, con línea continua,
+
+y el inelástico, con línea discontinua.
+
+El punto que separa los dos tramos es el de elasticidad unitaria.
+
+La nota del panel dice dónde está.
+
+Escribes el precio actual y un cambio de precio:
+
+positivo si subes el precio, negativo si lo bajas.
+
+Mira primero en qué tramo cae tu precio actual:
+
+en la línea continua o en la discontinua.
+
+La tabla compara el tramo y el ingreso total en los dos precios.
+
+El ingreso total es el precio por la cantidad.
+
+Con «Resuelve primero» activo, la tabla queda oculta.
+
+Haz tu cuenta antes de mirarla.
+
+Dilo en palabras: en qué tramo está tu precio y cuánto cambia el ingreso total,
+
+con sus números.
+
+El error más común es mirar las áreas antes que el equilibrio.
+
+Las áreas dependen del precio y la cantidad de equilibrio.
+
+Lee en orden: los cuatro números, el equilibrio,
+
+los excedentes y, al final, el gráfico.
+
+Quedó bien si dices cuánto vale cada excedente,
+
+en qué unidad, y qué número cambiaste para comparar.
+
+Los videos de las demás pestañas están en «Videos de ayuda», arriba.
+
+Para volver a la Trayectoria, usa «Trayectoria 2027».
+
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.
