@@ -1,0 +1,115 @@
+En el paso cinco, la primera narración,
+
+explicas con tus palabras qué hay detrás de tu cálculo.
+
+Narrar es contar el mecanismo: qué cambia, por qué cambia y qué pasa después.
+
+Se escribe en la sala y sin inteligencia artificial.
+
+Así muestra lo que ya sabes explicar.
+
+El paso se abre cuando completas el contraste.
+
+Tiene cuatro zonas.
+
+Arriba está la consigna de tu ciclo: qué tienes que explicar y a quién.
+
+Cada ciclo tiene la suya, así que aquí no la mostramos.
+
+Debajo de la consigna hay tres preguntas guía.
+
+Para cada término de tu ecuación:
+
+¿qué representa?, ¿por qué tiene ese signo o ese tamaño?, ¿qué pasa si cambia?
+
+Más abajo, una pauta para que tu narración quede completa: qué observaste,
+
+con qué modelo lo ordenaste, qué cambió,
+
+qué efectos se siguen y qué deja afuera el modelo.
+
+Escribe en la caja «Tu narración», con tus números y con frases completas.
+
+El contador es orientativo: entre 80 y 200 palabras.
+
+Importa más que cada frase diga su porqué.
+
+En el teléfono funciona igual: la caja ocupa el ancho de la pantalla.
+
+Tu narración se revisa con cuatro niveles.
+
+Están en esta misma pantalla, más abajo, en «Después de la sesión».
+
+Léelos antes de escribir.
+
+Un ejemplo de las instrucciones del curso: sube la harina;
+
+¿qué pasa con el pan?
+
+Nivel uno: repites el resultado.
+
+Sube la harina, entonces baja c y el precio del pan sube.
+
+Nivel dos: explicas algunos términos, pero no cómo se conectan.
+
+Nivel tres: dices qué representa cada término,
+
+por qué tiene su signo y qué pasa si cambia un parámetro.
+
+Son las tres preguntas guía.
+
+En el ejemplo: si la harina sube, a cualquier precio conviene hornear menos,
+
+así que c baja y la oferta se corre a la izquierda.
+
+Lo que separa el nivel dos del tres es la conexión.
+
+No basta con definir cada término: tienes que decir cómo uno lleva al otro.
+
+Nivel cuatro: además, cuentas cómo ese análisis resuelve el problema de la
+
+empresa, de modo que lo entendería alguien que nunca estudió economía.
+
+El ejemplo es de la harina; tu ciclo tiene otros
+
+hechos y puede tener otro mecanismo.
+
+Copia el método, no la conclusión.
+
+Si pulsas «Sellar narración» con la caja vacía,
+
+MercaLab te avisa: «Escribe tu narración antes de sellarla.»
+
+Cuando termines, pulsa «Sellar narración».
+
+MercaLab te pregunta si quieres sellar ahora, porque después no podrás cambiarla.
+
+Si te falta algo, pulsa «Todavía no».
+
+Si está lista, pulsa «Sí, sellar».
+
+Sellar significa guardarla con la hora y una huella:
+
+un código que permite detectar si el texto cambia después de sellarlo.
+
+No es una firma.
+
+MercaLab no pone nota a tu narración.
+
+El nivel lo asigna una persona, con la misma tabla que leíste.
+
+Según las instrucciones del curso,
+
+se sortean 3 de tus bitácoras, y en ellas se corrige tu narración.
+
+Como no sabes cuáles, todas cuentan.
+
+Después de la sesión puedes escribir una versión revisada.
+
+Tu primera narración y tu predicción no cambian.
+
+Si en la revisión usas inteligencia artificial, lo declaras ahí mismo.
+
+Lo explica el video «Después de la clase».
+
+Para volver a tu lista, usa «← Volver a Tus ciclos».

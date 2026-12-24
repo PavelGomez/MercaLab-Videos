@@ -1,0 +1,79 @@
+En este video calculas con tus parámetros y
+
+comparas tu resultado con el laboratorio.
+
+Son los pasos tres y cuatro.
+
+Un parámetro es un número propio de tu caso.
+
+Tus compañeros tienen otros.
+
+El paso tres, la formalización, se abre cuando sellas tu predicción,
+
+es decir, cuando la guardas con la hora.
+
+Bajo el título está «Ver cómo se hace».
+
+Arriba está la tabla «Tus parámetros personales».
+
+MercaLab los calcula desde tu código:
+
+por eso copiar el resultado de otra persona no sirve.
+
+Debajo están las preguntas.
+
+Escribe tu respuesta y pulsa «Revisar».
+
+«Revisar» te dice si está bien o no, sin mostrar el valor correcto.
+
+Tienes 3 intentos por pregunta.
+
+Puedes escribir con punto de miles, con coma decimal o como fracción.
+
+Si no está bien, te dice cuántos intentos te quedan.
+
+Revisa tu cálculo antes de volver a probar.
+
+Si está bien, dice «Correcto» y en qué intento.
+
+Cuando respondes todas, el paso queda completo y se abre el contraste.
+
+Paso cuatro, el contraste.
+
+Pulsa «Abrir en el laboratorio con mis parámetros».
+
+Se abre en otra pestaña, con tus números ya puestos.
+
+En el laboratorio, lee los resultados:
+
+el máximo de cada bien y lo que cuesta el pedido.
+
+Mira también el gráfico: la frontera y el pedido.
+
+Vuelve a la pestaña del ciclo y escribe,
+
+en «Lo que muestra el laboratorio», los valores que leíste.
+
+MercaLab compara cada valor con tu cálculo y te dice si coinciden.
+
+Después elige el diagnóstico que explica lo que viste.
+
+Si eliges «Otro», explica en tus palabras.
+
+El laboratorio tiene su propio video: «El laboratorio: cómo leer cualquier pestaña».
+
+El error más común es escribir en «Lo que muestra el
+
+laboratorio» lo que calculaste, en vez de lo que leíste.
+
+El contraste sirve justo para ver si hay una diferencia.
+
+Si la hay, no la escondas: el diagnóstico es para eso.
+
+Quedó bien si el paso tres y el paso cuatro dicen «Completo».
+
+Lo que sigue es la primera narración: explicar con tus palabras.
+
+Lo explica el video «Explicar con tus palabras».
+
+Para volver a tu lista, usa «← Volver a Tus ciclos».

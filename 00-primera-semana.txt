@@ -1,0 +1,181 @@
+Imagina que resuelves un ejercicio y el número te da bien.
+
+Ahora alguien te pregunta por qué.
+
+¿Sabrías explicarlo?
+
+En este curso no basta con llegar al número.
+
+Tienes que poder explicar qué significa, de dónde sale y qué pasaría si algo cambia.
+
+Este video te muestra MercaLab de principio a fin,
+
+y lo que tienes que hacer antes de tu primera clase.
+
+Son seis partes.
+
+Puedes pausar cuando quieras.
+
+MercaLab tiene dos partes.
+
+La Trayectoria es donde haces cada ciclo, paso a paso.
+
+El laboratorio es donde compruebas tus cálculos con un gráfico.
+
+Un ciclo es un problema de una organización que resuelves en siete pasos,
+
+en la misma sesión de clases.
+
+Hay 13 ciclos en el semestre, uno por cada semana con clases.
+
+Para trabajar de verdad usas un código, que MercaLab genera al azar.
+
+Tu código reemplaza tu nombre en todo lo que entregas.
+
+Para mirar sin guardar nada, pulsa «Probar un ciclo».
+
+Abre cualquier ciclo en modo demostración.
+
+Cada ciclo tiene siete pasos, siempre en el mismo orden.
+
+Uno: la situación.
+
+Lees el problema: quién decide y qué decide.
+
+Dos: la predicción.
+
+Antes de calcular, anotas qué crees que pasará, y la sellas:
+
+queda guardada con la hora y ya no se puede cambiar.
+
+La predicción no tiene nota.
+
+Equivocarte también sirve: después comparas lo que creías con lo que aprendiste.
+
+Tres: la formalización.
+
+Calculas con tus parámetros, que son los números propios de tu caso.
+
+Tus compañeros tienen otros.
+
+Cuatro: el contraste.
+
+Con «Abrir en el laboratorio con mis parámetros»,
+
+comparas tu cálculo con el gráfico.
+
+Cinco: la primera narración.
+
+En la sala y sin inteligencia artificial,
+
+explicas con tus palabras qué hay detrás del cálculo.
+
+También se sella.
+
+Seis: la transferencia.
+
+Usas el mismo razonamiento en un caso nuevo.
+
+Siete: la salida.
+
+Escribes tu recomendación y exportas tu bitácora,
+
+el archivo con todo lo que hiciste en el ciclo.
+
+Dentro de un ciclo, este índice te dice en qué paso vas.
+
+Cada paso se abre cuando completas el anterior.
+
+La franja de arriba te recuerda que estás en modo demostración:
+
+nada de lo que hagas se guarda.
+
+MercaLab no te pide tu nombre, tu RUT ni tu correo.
+
+Tampoco envía datos a ningún servidor: todo queda en tu navegador.
+
+Por eso tu borrador vive en ese navegador y en ese computador.
+
+Si cambias de equipo, no viaja contigo.
+
+Al final de la sesión pulsas «Exportar bitácora».
+
+Se descargan dos archivos: un .md,
+
+que es el que se corrige, y un .pdf para leerlo o imprimirlo.
+
+Los dos se suben al buzón de Efinis de ese ciclo.
+
+El plazo es de 48 horas desde el fin de tu sesión.
+
+Puedes volver a exportar si completas o revisas algo.
+
+La predicción y la primera narración salen siempre con su sello original.
+
+El profesor y los ayudantes corrigen por código,
+
+sin saber de quién es cada bitácora.
+
+Efinis sí registra quién sube cada archivo.
+
+¿Para qué tanto registro?
+
+Para que veas cómo avanzas, y para que el curso sepa qué se está aprendiendo.
+
+Eso se llama aseguramiento del aprendizaje, AoL en inglés:
+
+mirar qué saben hacer los estudiantes y usarlo para mejorar el curso.
+
+Antes de escribir, puedes leer los cuatro niveles con que se revisa tu narración.
+
+Así sabes qué se espera antes de empezar.
+
+Después de la sesión, marcas en qué nivel crees estar.
+
+Es una autoevaluación, no una nota.
+
+MercaLab te dice si un cálculo está bien, pero no pone nota a tu narración.
+
+El nivel lo asigna una persona, con esa misma tabla.
+
+Según las instrucciones del curso, la trayectoria vale un 6 % de la nota:
+
+cuenta que entregues a tiempo, y la calidad de 3 bitácoras sorteadas.
+
+Y como repites el mismo recorrido 13 veces, ves cómo cambias,
+
+y el profesor puede ajustar el curso a tiempo.
+
+Antes de tu primera clase, haz tres cosas.
+
+Uno: abre la Trayectoria y pulsa «Generar mi código».
+
+Lee cómo se usan tus datos.
+
+Al final, la pregunta seis te pide autorizar,
+
+o no, el uso de tus datos en investigación.
+
+Tu respuesta es libre y no cambia tu nota.
+
+Dos: pulsa «Descargar registro» y guarda el archivo.
+
+Te sirve para recuperar tu código en otro equipo.
+
+El botón se activa cuando respondes.
+
+Ese archivo también se sube a Efinis, al buzón del registro de código.
+
+Tres: en «Tus ciclos», abre el ciclo de práctica y recorre los siete pasos.
+
+No tiene nota y no se sube a Efinis.
+
+En la clase, el profesor proyecta un código de sesión.
+
+Lo escribes en el paso dos y pulsas «Registrar sesión».
+
+Cada pantalla tiene su video corto.
+
+Búscalo en «Ver cómo se hace», o en la página «Videos de ayuda».
+
+Para volver desde un ciclo, usa «← Volver a Tus ciclos».

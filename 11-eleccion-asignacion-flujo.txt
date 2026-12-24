@@ -1,0 +1,83 @@
+En este video recorres las tres pestañas de Fundamentos:
+
+Elección, Asignación y Flujo circular.
+
+En cada una ves qué pregunta responde, qué escribes, qué miras primero,
+
+cómo comparar dos situaciones y cómo decirlo en palabras.
+
+Las tres están en el menú «Fundamentos».
+
+Cada una tiene su «Ver cómo se hace», bajo el título.
+
+Elección responde:
+
+¿cuánto cuesta producir una unidad más de un bien,
+
+medido en lo que se deja de producir del otro?
+
+Escribes los parámetros, que son los números del caso: en el Taller de costura,
+
+cuarenta horas a la semana, y ocho poleras o dos chaquetas por hora.
+
+Mira primero los máximos: trescientas veinte poleras u ochenta chaquetas por semana.
+
+Compara: con un pedido de veinte chaquetas, se dejan de coser ochenta poleras.
+
+En palabras: cada chaqueta cuesta cuatro poleras,
+
+porque en el tiempo de una chaqueta se cosen cuatro poleras.
+
+Asignación responde: si hay menos unidades que interesados,
+
+¿quién se queda con ellas, y cuánto valor se crea o se pierde?
+
+Escribes cuántas unidades hay, la demanda,
+
+el precio fijo y lo que cuesta una hora de fila.
+
+En el Taller deportivo municipal hay sesenta cupos a diez mil pesos.
+
+Mira primero el precio que vaciaría el mercado, treinta mil pesos,
+
+y el exceso de demanda: ochenta personas sin cupo.
+
+Luego la tabla: quién obtiene los cupos con precio,
+
+con fila, con sorteo o con una autoridad.
+
+Compara: con el precio fijo en veinte mil pesos, el exceso baja a cuarenta personas.
+
+En palabras, separa lo que dice el cálculo de lo que es opinión:
+
+cuál mecanismo es más justo depende de qué valoras.
+
+Flujo circular responde:
+
+¿por dónde circula el dinero de un sueldo,
+
+y cómo calzan las filtraciones con las inyecciones?
+
+Escribes las cuentas: ingreso, consumo, inversión, ahorro y,
+
+si los hay, gobierno y comercio con el resto del mundo.
+
+Mira primero si cuadran: en la economía cerrada sin gobierno,
+
+filtraciones e inyecciones suman veinte.
+
+Compara con gobierno: se agregan impuestos y gasto público,
+
+y las dos suman treinta y cinco.
+
+En palabras: lo que sale del circuito entre hogares y empresas vuelve a entrar.
+
+El error más común es leer un número sin su unidad.
+
+Di siempre en qué se mide: poleras por semana, miles de pesos, personas.
+
+Quedó bien si, en cada pestaña, puedes decir en una frase qué cambió y qué se movió.
+
+Los videos de las demás pestañas aparecen en «Videos de ayuda».
+
+Para volver a tu ciclo, vuelve a su pestaña, o usa «Trayectoria 2027».

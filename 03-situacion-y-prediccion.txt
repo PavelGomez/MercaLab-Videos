@@ -1,0 +1,93 @@
+En este video haces los dos primeros pasos de un ciclo:
+
+lees la situación y sellas tu predicción.
+
+Sellar es guardar tu predicción con la hora y una huella.
+
+Después ya no se puede cambiar.
+
+Se sella para que quede lo que creías antes de calcular.
+
+Al final del ciclo lo comparas con lo que aprendiste.
+
+Lo mostramos en el ciclo de práctica, con un código de ejemplo.
+
+Al abrir un ciclo, arriba ves su título y tu código.
+
+El de práctica dice «Práctica sin nota».
+
+Debajo está el índice de los siete pasos.
+
+Cada paso se abre cuando completas el anterior.
+
+Bajo el título de cada paso está «Ver cómo se hace».
+
+Paso uno, la situación.
+
+Léela con calma: quién decide, qué decide y con qué datos.
+
+Las letras del texto son tus parámetros: los números propios de tu caso.
+
+Sus valores aparecen en el paso tres.
+
+Cuando termines, pulsa «Leí la situación».
+
+Paso dos, la predicción.
+
+En los ciclos del curso, primero eliges tu sección y escribes el
+
+código de sesión que el profesor proyecta en la sala.
+
+Luego pulsas «Registrar sesión», y MercaLab confirma la sesión y la sección.
+
+El ciclo de práctica no pide código de sesión.
+
+Después viene la pregunta.
+
+Antes de cualquier explicación, anticipas qué crees que pasará.
+
+Marca la opción que tú creas.
+
+Aquí no te decimos cuál: lo que cuenta es tu propia lectura.
+
+Escribe por qué, en tres líneas, y marca tu confianza: baja, media o alta.
+
+Si te falta algo, MercaLab te dice qué completar.
+
+Cuando esté lista, pulsa «Sellar predicción».
+
+MercaLab te pregunta si quieres sellar ahora, porque después no podrás cambiarla.
+
+Si está lista, pulsa «Sí, sellar».
+
+Si no, «Todavía no».
+
+Queda sellada con la hora y una huella:
+
+un código que permite detectar si el texto cambia después.
+
+No es una firma.
+
+En el teléfono funciona igual.
+
+El error más común es pensar que la predicción tiene que estar bien.
+
+No tiene nota.
+
+Equivocarte es normal y útil: después comparas lo que creías con lo que aprendiste.
+
+Si llegas tarde, pulsa «Llegué tarde: seguir sin sellar».
+
+Tu bitácora, el archivo de tu ciclo,
+
+queda marcada «sin predicción sellada», y sigues con los demás pasos.
+
+Quedó bien si ves «Predicción sellada a las…», con la hora, y se abre el paso tres.
+
+Lo que sigue es calcular con tus parámetros.
+
+Lo explica el video «Calcular y contrastar».
+
+Para volver a tu lista, usa «← Volver a Tus ciclos».
+
+Tu borrador queda guardado en este navegador.

@@ -1,0 +1,274 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.121
+Imagina que resuelves un ejercicio y el número te da bien.
+
+00:00:04.161 --> 00:00:06.325
+Ahora alguien te pregunta por qué.
+
+00:00:06.365 --> 00:00:07.622
+¿Sabrías explicarlo?
+
+00:00:08.162 --> 00:00:10.918
+En este curso no basta con llegar al número.
+
+00:00:10.958 --> 00:00:16.256
+Tienes que poder explicar qué significa, de dónde sale y qué pasaría si algo cambia.
+
+00:00:16.796 --> 00:00:19.895
+Este video te muestra MercaLab de principio a fin,
+
+00:00:19.935 --> 00:00:23.159
+y lo que tienes que hacer antes de tu primera clase.
+
+00:00:23.699 --> 00:00:24.776
+Son seis partes.
+
+00:00:24.816 --> 00:00:26.800
+Puedes pausar cuando quieras.
+
+00:00:27.280 --> 00:00:28.976
+MercaLab tiene dos partes.
+
+00:00:29.016 --> 00:00:32.580
+La Trayectoria es donde haces cada ciclo, paso a paso.
+
+00:00:32.620 --> 00:00:36.786
+El laboratorio es donde compruebas tus cálculos con un gráfico.
+
+00:00:37.326 --> 00:00:41.850
+Un ciclo es un problema de una organización que resuelves en siete pasos,
+
+00:00:41.890 --> 00:00:43.663
+en la misma sesión de clases.
+
+00:00:44.203 --> 00:00:48.404
+Hay 13 ciclos en el semestre, uno por cada semana con clases.
+
+00:00:48.944 --> 00:00:53.132
+Para trabajar de verdad usas un código, que MercaLab genera al azar.
+
+00:00:53.172 --> 00:00:56.489
+Tu código reemplaza tu nombre en todo lo que entregas.
+
+00:00:57.029 --> 00:01:00.348
+Para mirar sin guardar nada, pulsa «Probar un ciclo».
+
+00:01:00.388 --> 00:01:03.010
+Abre cualquier ciclo en modo demostración.
+
+00:01:03.520 --> 00:01:07.092
+Cada ciclo tiene siete pasos, siempre en el mismo orden.
+
+00:01:07.632 --> 00:01:08.850
+Uno: la situación.
+
+00:01:08.890 --> 00:01:11.925
+Lees el problema: quién decide y qué decide.
+
+00:01:12.465 --> 00:01:13.638
+Dos: la predicción.
+
+00:01:13.678 --> 00:01:17.467
+Antes de calcular, anotas qué crees que pasará, y la sellas:
+
+00:01:17.507 --> 00:01:20.786
+queda guardada con la hora y ya no se puede cambiar.
+
+00:01:21.326 --> 00:01:23.043
+La predicción no tiene nota.
+
+00:01:23.083 --> 00:01:28.064
+Equivocarte también sirve: después comparas lo que creías con lo que aprendiste.
+
+00:01:28.604 --> 00:01:30.068
+Tres: la formalización.
+
+00:01:30.108 --> 00:01:34.516
+Calculas con tus parámetros, que son los números propios de tu caso.
+
+00:01:34.556 --> 00:01:36.347
+Tus compañeros tienen otros.
+
+00:01:36.887 --> 00:01:38.144
+Cuatro: el contraste.
+
+00:01:38.184 --> 00:01:41.171
+Con «Abrir en el laboratorio con mis parámetros»,
+
+00:01:41.211 --> 00:01:43.333
+comparas tu cálculo con el gráfico.
+
+00:01:43.873 --> 00:01:45.635
+Cinco: la primera narración.
+
+00:01:45.675 --> 00:01:48.273
+En la sala y sin inteligencia artificial,
+
+00:01:48.313 --> 00:01:51.684
+explicas con tus palabras qué hay detrás del cálculo.
+
+00:01:51.724 --> 00:01:52.778
+También se sella.
+
+00:01:53.318 --> 00:01:54.871
+Seis: la transferencia.
+
+00:01:54.911 --> 00:01:57.918
+Usas el mismo razonamiento en un caso nuevo.
+
+00:01:58.458 --> 00:01:59.509
+Siete: la salida.
+
+00:01:59.549 --> 00:02:02.653
+Escribes tu recomendación y exportas tu bitácora,
+
+00:02:02.693 --> 00:02:05.669
+el archivo con todo lo que hiciste en el ciclo.
+
+00:02:06.209 --> 00:02:09.801
+Dentro de un ciclo, este índice te dice en qué paso vas.
+
+00:02:09.841 --> 00:02:12.850
+Cada paso se abre cuando completas el anterior.
+
+00:02:13.390 --> 00:02:17.152
+La franja de arriba te recuerda que estás en modo demostración:
+
+00:02:17.192 --> 00:02:19.023
+nada de lo que hagas se guarda.
+
+00:02:19.520 --> 00:02:22.819
+MercaLab no te pide tu nombre, tu RUT ni tu correo.
+
+00:02:22.859 --> 00:02:27.141
+Tampoco envía datos a ningún servidor: todo queda en tu navegador.
+
+00:02:27.681 --> 00:02:31.687
+Por eso tu borrador vive en ese navegador y en ese computador.
+
+00:02:31.727 --> 00:02:34.232
+Si cambias de equipo, no viaja contigo.
+
+00:02:34.772 --> 00:02:38.228
+Al final de la sesión pulsas «Exportar bitácora».
+
+00:02:38.268 --> 00:02:40.653
+Se descargan dos archivos: un .md,
+
+00:02:40.693 --> 00:02:45.005
+que es el que se corrige, y un .pdf para leerlo o imprimirlo.
+
+00:02:45.545 --> 00:02:48.581
+Los dos se suben al buzón de Efinis de ese ciclo.
+
+00:02:49.121 --> 00:02:53.068
+El plazo es de 48 horas desde el fin de tu sesión.
+
+00:02:53.608 --> 00:02:57.031
+Puedes volver a exportar si completas o revisas algo.
+
+00:02:57.071 --> 00:03:01.801
+La predicción y la primera narración salen siempre con su sello original.
+
+00:03:02.341 --> 00:03:05.427
+El profesor y los ayudantes corrigen por código,
+
+00:03:05.467 --> 00:03:07.772
+sin saber de quién es cada bitácora.
+
+00:03:07.812 --> 00:03:10.572
+Efinis sí registra quién sube cada archivo.
+
+00:03:11.080 --> 00:03:12.582
+¿Para qué tanto registro?
+
+00:03:12.622 --> 00:03:17.330
+Para que veas cómo avanzas, y para que el curso sepa qué se está aprendiendo.
+
+00:03:17.870 --> 00:03:21.517
+Eso se llama aseguramiento del aprendizaje, AoL en inglés:
+
+00:03:21.557 --> 00:03:25.903
+mirar qué saben hacer los estudiantes y usarlo para mejorar el curso.
+
+00:03:26.443 --> 00:03:31.433
+Antes de escribir, puedes leer los cuatro niveles con que se revisa tu narración.
+
+00:03:31.473 --> 00:03:33.979
+Así sabes qué se espera antes de empezar.
+
+00:03:34.519 --> 00:03:37.879
+Después de la sesión, marcas en qué nivel crees estar.
+
+00:03:37.919 --> 00:03:40.083
+Es una autoevaluación, no una nota.
+
+00:03:40.623 --> 00:03:45.345
+MercaLab te dice si un cálculo está bien, pero no pone nota a tu narración.
+
+00:03:45.385 --> 00:03:48.646
+El nivel lo asigna una persona, con esa misma tabla.
+
+00:03:49.186 --> 00:03:54.063
+Según las instrucciones del curso, la trayectoria vale un 6 % de la nota:
+
+00:03:54.103 --> 00:03:58.710
+cuenta que entregues a tiempo, y la calidad de 3 bitácoras sorteadas.
+
+00:03:59.250 --> 00:04:03.237
+Y como repites el mismo recorrido 13 veces, ves cómo cambias,
+
+00:04:03.277 --> 00:04:06.274
+y el profesor puede ajustar el curso a tiempo.
+
+00:04:06.760 --> 00:04:09.586
+Antes de tu primera clase, haz tres cosas.
+
+00:04:10.126 --> 00:04:13.686
+Uno: abre la Trayectoria y pulsa «Generar mi código».
+
+00:04:13.726 --> 00:04:15.520
+Lee cómo se usan tus datos.
+
+00:04:16.060 --> 00:04:19.008
+Al final, la pregunta seis te pide autorizar,
+
+00:04:19.048 --> 00:04:21.864
+o no, el uso de tus datos en investigación.
+
+00:04:21.904 --> 00:04:24.653
+Tu respuesta es libre y no cambia tu nota.
+
+00:04:25.193 --> 00:04:28.487
+Dos: pulsa «Descargar registro» y guarda el archivo.
+
+00:04:28.527 --> 00:04:31.629
+Te sirve para recuperar tu código en otro equipo.
+
+00:04:31.669 --> 00:04:33.937
+El botón se activa cuando respondes.
+
+00:04:34.477 --> 00:04:38.908
+Ese archivo también se sube a Efinis, al buzón del registro de código.
+
+00:04:39.448 --> 00:04:44.224
+Tres: en «Tus ciclos», abre el ciclo de práctica y recorre los siete pasos.
+
+00:04:44.264 --> 00:04:46.536
+No tiene nota y no se sube a Efinis.
+
+00:04:47.076 --> 00:04:50.641
+En la clase, el profesor proyecta un código de sesión.
+
+00:04:50.681 --> 00:04:54.313
+Lo escribes en el paso dos y pulsas «Registrar sesión».
+
+00:04:54.853 --> 00:04:57.055
+Cada pantalla tiene su video corto.
+
+00:04:57.095 --> 00:05:01.156
+Búscalo en «Ver cómo se hace», o en la página «Videos de ayuda».
+
+00:05:01.696 --> 00:05:05.007
+Para volver desde un ciclo, usa «← Volver a Tus ciclos».

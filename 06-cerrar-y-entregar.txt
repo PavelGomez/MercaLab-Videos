@@ -1,0 +1,75 @@
+En este video cierras el ciclo: haces la transferencia y la salida,
+
+exportas tu bitácora y la entregas.
+
+La bitácora es el archivo con todo lo que hiciste en el ciclo.
+
+Estás después de sellar tu primera narración:
+
+tu explicación del paso cinco quedó guardada con la hora.
+
+El paso seis se abre solo, y bajo su título está «Ver cómo se hace».
+
+Paso seis, la transferencia: una variante corta del mismo problema, sin laboratorio.
+
+Usas el mismo razonamiento en un caso nuevo.
+
+Se responde como el paso tres: escribes y pulsas «Revisar».
+
+Paso siete, la salida.
+
+Tres preguntas: qué recomiendas,
+
+qué se sacrifica y qué te haría cambiar de recomendación.
+
+La última es opcional: qué cambió en tu forma de verlo.
+
+MercaLab te dice si tu salida responde cada pregunta.
+
+Luego pulsa «Exportar bitácora».
+
+Se descargan dos archivos: un .md,
+
+que es el que se corrige, y un .pdf para leerlo o imprimirlo.
+
+En un ciclo del curso, el nombre lleva el número del ciclo y tu código.
+
+En el de práctica dice «Practica» y no se sube: es para ti.
+
+Los dos archivos se suben al buzón de Efinis de ese ciclo.
+
+El plazo es de 48 horas desde el fin de tu sesión.
+
+En el teléfono, el botón está en el mismo lugar.
+
+El error más común es subir solo uno de los dos archivos.
+
+Sube los dos: el .md y el .pdf.
+
+Otro error es escribir tu nombre o tu correo.
+
+La bitácora solo lleva tu código.
+
+Si MercaLab ve un dato personal, te avisa antes de exportar.
+
+Pulsa «Revisar mis textos» y bórralo.
+
+Quedó bien si MercaLab dice «Descargaste» para los dos archivos.
+
+Antes de subir, revisa tres cosas:
+
+el nombre tiene el número del ciclo y tu código, subes los dos archivos,
+
+y los subes al buzón del ciclo correcto, dentro del plazo.
+
+Si corriges algo dentro del plazo, puedes volver a exportar y subir de nuevo.
+
+Vale el último archivo que subas.
+
+La predicción y la primera narración salen siempre con su sello original.
+
+Lo que sigue pasa después de la clase: la narración revisada y la autoevaluación.
+
+Lo explica el video «Después de la clase».
+
+Para volver a tu lista, usa «← Volver a Tus ciclos».

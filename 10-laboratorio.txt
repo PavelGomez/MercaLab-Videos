@@ -1,0 +1,75 @@
+En este video aprendes a leer cualquier pestaña del laboratorio,
+
+con cinco preguntas.
+
+Qué pregunta responde, qué escribes, qué miras primero,
+
+cómo comparas dos situaciones y cómo lo dices en palabras.
+
+El laboratorio es la otra parte de MercaLab.
+
+Lo abres desde el paso cuatro de un ciclo, o desde su página de inicio.
+
+Arriba, la barra tiene «Trayectoria 2027» y «Videos de ayuda».
+
+Las pestañas están en el menú, agrupadas:
+
+Fundamentos, Mercados, Comercio y otras.
+
+Cada pestaña parte con una pregunta.
+
+En Elección:
+
+¿cuánto cuesta producir una unidad más de un bien,
+
+medido en lo que se deja de producir del otro?
+
+Los ejemplos cargan un caso listo.
+
+Aquí usamos el Taller de costura.
+
+Después vienen los parámetros, los números del caso.
+
+Si cambias uno, todo se recalcula.
+
+Mira primero los resultados: aquí, el máximo de cada bien.
+
+Luego el gráfico.
+
+Cada pestaña dice, debajo, cómo leerlo.
+
+Para comparar dos situaciones, cambia un solo número y mira qué se mueve.
+
+Con un pedido de veinte chaquetas,
+
+el laboratorio dice cuántas poleras se dejan de coser, y si conviene.
+
+Dilo en palabras: qué cambió, qué se movió y por qué.
+
+«Restablecer» vuelve a los valores del ejemplo. «Copiar enlace
+
+a este escenario» guarda tus números en un enlace.
+
+«Resuelve primero» oculta los resultados para que los calcules antes de mirarlos.
+
+Escribes tus valores y pulsas «Comprobar».
+
+Lo que no coincide se marca con una equis.
+
+Desde el segundo intento fallido aparece «Mostrar resultados».
+
+El error más común es mirar el gráfico sin leer la pregunta de la pestaña.
+
+Empieza siempre por la pregunta.
+
+Después los parámetros, los resultados y, al final, el gráfico.
+
+Quedó bien si puedes decir en una frase qué muestra el resultado, con sus unidades.
+
+Lo que sigue: el video «Elección,
+
+Asignación y Flujo circular» recorre las tres primeras pestañas.
+
+Para volver a la Trayectoria, usa «Trayectoria 2027», arriba.
+
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.

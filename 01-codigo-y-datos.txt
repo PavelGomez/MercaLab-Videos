@@ -1,0 +1,93 @@
+En este video sacas tu código de MercaLab,
+
+entiendes qué pasa con tus datos y guardas tu archivo de registro.
+
+Lo haces una sola vez, antes de tu primera clase.
+
+Abre la Trayectoria de MercaLab.
+
+La primera pantalla se llama «Tu código».
+
+Debajo del título está el botón «Ver cómo se hace».
+
+Abre este mismo video.
+
+Si es tu primera vez, pulsa «Generar mi código».
+
+MercaLab crea un código al azar.
+
+Este es un código de ejemplo: el tuyo será otro.
+
+Tu código reemplaza tu nombre en todo lo que entregas.
+
+MercaLab no te pide tu nombre, tu RUT ni tu correo.
+
+Debajo están tus datos, en seis puntos: qué se registra, para qué se usa,
+
+quién lo ve, cuánto tiempo se guarda, tus derechos y lo que decides tú.
+
+Léelos.
+
+El punto dos dice para qué se usan.
+
+Uno de los usos es calificar tu trayectoria,
+
+que según las instrucciones del curso vale un 6 % de la nota.
+
+El punto tres dice quién los ve.
+
+El profesor y los ayudantes corrigen tus bitácoras por código,
+
+sin saber de quién son.
+
+La bitácora es el archivo con todo lo que haces en un ciclo.
+
+Efinis sí registra quién sube cada archivo, como en cualquier entrega del curso.
+
+El punto seis es una pregunta: si autorizas, o no,
+
+que tus datos se usen en investigación educativa.
+
+Tu respuesta es libre y no cambia tu nota.
+
+El botón «Descargar registro» se activa cuando respondes.
+
+Púlsalo y guarda el archivo.
+
+MercaLab te recuerda para qué sirve: para recuperar tu código en otro equipo.
+
+Ese archivo también se sube a Efinis, al buzón del registro de código.
+
+Después, pulsa «Ir a mis ciclos».
+
+El error más común es generar un código nuevo en otro computador.
+
+Así quedan bitácoras tuyas con dos códigos distintos.
+
+Si en este navegador ya tienes uno, MercaLab te avisa antes:
+
+si generas otro, avísale al profesor antes de entregar tu próxima bitácora.
+
+En otro equipo, usa «Ya tengo un código».
+
+Escríbelo y pulsa «Usar este código».
+
+O carga tu archivo de registro, o tu última bitácora.
+
+MercaLab saca el código de ahí.
+
+Si te equivocas en una letra, MercaLab te ayuda:
+
+los códigos no usan letras que se confunden con números, como la O y el cero.
+
+Quedó bien si llegas a «Tus ciclos» y arriba ves tu código.
+
+Además, tienes guardado tu archivo de registro, y lo subiste a Efinis.
+
+Lo que sigue es elegir por dónde partir.
+
+Lo explica el video «Tus ciclos: por dónde partir».
+
+Si cierras MercaLab, al volver a abrirlo en este mismo navegador
+
+entras directo a «Tus ciclos»: tu código queda guardado aquí.
