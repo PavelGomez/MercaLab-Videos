@@ -1,0 +1,89 @@
+En este video aprendes a usar Intervenciones: qué pregunta responde cada panel,
+
+qué escribes, qué miras primero y cómo comparas.
+
+Intervenciones está en el menú «Mercados».
+
+Tiene dos paneles: «Precios regulados» e «Impuestos y Subsidios».
+
+«Precios regulados» responde:
+
+¿qué pasa si la ley fija un precio máximo o un precio mínimo?
+
+Escribes los cuatro números del mercado.
+
+Aquí, los de ejemplo de la pestaña: ciento veinte, uno, menos treinta y dos.
+
+O pulsas «Sincronizar con Simulador».
+
+Luego eliges el tipo, techo o piso, y escribes el precio regulado.
+
+Aquí, un techo de cuarenta y cinco.
+
+Activa «Resuelve primero».
+
+Escribe la cantidad que se quiere comprar y la que se ofrece a ese precio,
+
+y pulsa «Comprobar».
+
+Mira primero si el precio regulado actúa.
+
+La nota del panel lo dice: solo tiene impacto si es efectivo respecto al equilibrio.
+
+Dilo en palabras: qué precio fijó la ley y, a ese precio,
+
+cuánto se quiere comprar y cuánto se ofrece, con tus números.
+
+Para comparar, cambia solo el precio regulado,
+
+de cuarenta y cinco a cincuenta y cinco,
+
+y vuelve a escribir tus cantidades antes de mirar.
+
+«Impuestos y Subsidios» responde:
+
+¿qué pasa con los precios y la cantidad si el Estado
+
+cobra o paga un monto por cada unidad?
+
+Escribes el mercado, eliges impuesto o subsidio, y el monto.
+
+Aquí, un impuesto de diez.
+
+Con «Resuelve primero» activo, escribe el precio que paga el comprador,
+
+el que recibe el vendedor y la cantidad.
+
+Después de «Comprobar», mira primero el nuevo
+
+equilibrio y después el impacto sobre el bienestar.
+
+Dilo en palabras: cuánto paga el comprador,
+
+cuánto recibe el vendedor y cuántas unidades se venden, con tus números.
+
+Para comparar, cambia solo el tipo: de impuesto a subsidio, con el mismo monto.
+
+Vuelve a escribir tus tres números antes de mirar.
+
+El error más común es escribir el precio regulado
+
+sin saber dónde está el equilibrio.
+
+Así no sabes si la ley actúa.
+
+Ubica primero el equilibrio sin regulación, en el Simulador o con tu cálculo.
+
+Después escribe el precio regulado.
+
+Quedó bien si dices qué fijó la ley y cuánto, si actúa o no,
+
+y qué pasa con las cantidades, con tus números.
+
+Lo que sigue: el video «Fallas de mercado».
+
+Lo encuentras bajo el título de esa pestaña.
+
+Para volver a la Trayectoria, usa «Trayectoria 2027», arriba.
+
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.

@@ -1,0 +1,101 @@
+En este video aprendes a usar Ventaja comparativa y Comercio Internacional:
+
+qué pregunta responde cada una, qué escribes, qué miras primero y cómo comparas.
+
+Las dos pestañas están en el menú «Comercio» del laboratorio.
+
+Comercio Internacional tiene dos paneles:
+
+«Comercio y aranceles» y «Cuotas, sobretasas y exportación».
+
+Ventaja comparativa responde:
+
+¿quién debe producir qué, y a qué precio ganan las dos partes?
+
+Arriba hay ejemplos.
+
+Aquí usamos «Dos estudiantes que se reparten un trabajo»:
+
+Ana y Benja hacen láminas y páginas.
+
+Para cada parte escribes las horas disponibles y
+
+cuánto hace de cada bien en una hora.
+
+Fíjate en la unidad: unidades por hora u horas por unidad.
+
+El trato tiene tres números: el precio,
+
+en páginas por lámina; cuántas láminas se entregan; y el transporte.
+
+Mira primero el gráfico «Fronteras de producción»:
+
+la de cada parte y la conjunta, con su quiebre.
+
+Antes de mirar las tablas, activa «Resuelve primero».
+
+Escribe lo que le cuesta una lámina a cada parte,
+
+en páginas que deja de hacer, y pulsa «Comprobar».
+
+Dilo en palabras: cuánto le cuesta una lámina a cada parte,
+
+en páginas, con tus números.
+
+Para comparar, cambia un solo número del trato, como el precio, y vuelve a calcular.
+
+La última tabla dice si cada parte consume más o menos que sola.
+
+«Comercio y aranceles» responde:
+
+¿qué pasa en un país cuando compra o vende afuera al precio mundial,
+
+y qué cambia con un arancel?
+
+Escribes la demanda y la oferta, en la forma pe igual a A menos B por cu.
+
+Luego el precio mundial y el arancel por unidad.
+
+Activa «Resuelve primero».
+
+Escribe las importaciones o exportaciones y el cambio del bienestar,
+
+y pulsa «Comprobar».
+
+Mira primero «Situación detectada»: la demanda y la oferta con tus números.
+
+Dilo en palabras: a qué precio se compra adentro,
+
+cuánto se produce aquí y cuánto cruza la frontera, con tus números.
+
+Para comparar, usa los ejemplos.
+
+Con «Importador (TV)», el precio mundial queda bajo el cruce de las curvas.
+
+Con «Exportador (trigo)», queda arriba.
+
+El otro panel, «Cuotas, sobretasas y exportación», usa la notación del curso.
+
+Eliges el instrumento y su monto.
+
+También tiene «Resuelve primero»: escribes el precio interno,
+
+las unidades que cruzan la frontera y lo que se cobra.
+
+El error más común es mezclar las dos notaciones. «Comercio y aranceles» escribe el precio en función de
+
+la cantidad. «Cuotas, sobretasas y exportación»
+
+escribe la cantidad en función del precio.
+
+Antes de escribir, lee la nota de cada panel: dice qué forma usa.
+
+Quedó bien si dices cuánto le cuesta cada bien a cada parte,
+
+si el país importa o exporta, y con qué números lo calculaste.
+
+Los videos de las demás pestañas están en «Videos de ayuda», arriba.
+
+Para volver a la Trayectoria, usa «Trayectoria 2027».
+
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.

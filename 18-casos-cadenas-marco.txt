@@ -1,0 +1,61 @@
+En este video conoces tres pestañas de apoyo:
+
+Casos, Cadenas y Marco teórico.
+
+No tienen ciclo: sirven para practicar y para consultar.
+
+Casos y Cadenas están en el menú «Mercados».
+
+Marco teórico está en la barra del laboratorio.
+
+Casos guiados propone una secuencia: evento, variable, curva y equilibrio.
+
+Antes de tocar el simulador, haz tu predicción en palabras.
+
+Cada tarjeta trae un evento y dice qué probar en el Simulador.
+
+La curva y el equilibrio esperado van al final.
+
+Aquí van difuminados: tápalos tú también hasta tener tu respuesta.
+
+Después, prueba el cambio en el Simulador y compara con tu predicción.
+
+El Caso cero muestra la plantilla completa, de un evento a su nuevo equilibrio.
+
+También va difuminado: úsalo después de tu intento.
+
+Cadenas une dos mercados: el precio del primero es el costo del insumo del segundo.
+
+Arriba eliges uno de los dos casos.
+
+Cada uno muestra el mercado de arriba, el de abajo y la flecha que los une.
+
+Distingue dos tipos de cambio: la tubería, cuando se corta el paso,
+
+y la válvula, cuando alguien la cierra con el paso abierto.
+
+Bajo cada cuadro, «Replicación en el Simulador» trae los números para repetirlo tú.
+
+Marco teórico muestra las ecuaciones del Simulador y por qué tienen esos valores.
+
+Un parámetro es un número fijo de la ecuación, como la pendiente de la demanda.
+
+La tabla dice qué valor tiene cada uno y de dónde sale.
+
+Consúltalo cuando un número del Simulador no te calce.
+
+El error más común es leer la respuesta de la tarjeta antes de predecir.
+
+Así no sabes si la habrías sacado tú.
+
+Tapa la respuesta, escribe la tuya y recién después compara.
+
+Quedó bien si, antes de mirar, dices qué evento ocurre,
+
+qué variable y qué curva cambian, y qué esperas del equilibrio.
+
+Los videos de las demás pestañas están en «Videos de ayuda», arriba.
+
+Para volver a la Trayectoria, usa «Trayectoria 2027».
+
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.

@@ -1,0 +1,75 @@
+En este video aprendes a usar la pestaña Empresa:
+
+qué pregunta responde, qué escribes, qué miras primero y cómo comparas.
+
+«Empresa» está en la barra del laboratorio.
+
+Empresa responde:
+
+¿cuántas jornadas contratar,
+
+cuánto cuesta producir y cuándo conviene seguir, parar o cerrar?
+
+Arriba hay ejemplos.
+
+Aquí usamos «Taller de bicicletas».
+
+Primero, la producción de un día: dos números,
+
+A y B, y si las jornadas son enteras o divisibles.
+
+Después, en pesos: el precio por unidad,
+
+el pago por jornada y el costo fijo por día.
+
+A y B dan la forma de la producción del día.
+
+No la calculas a mano: la pestaña la usa para su tabla.
+
+La producción va en unidades por día.
+
+Los montos van en pesos por día.
+
+Activa «Resuelve primero».
+
+Escribe las jornadas que dejan más hoy,
+
+las unidades que producen y el resultado contable del día, y pulsa «Comprobar».
+
+Después de «Comprobar», mira primero «Qué conviene».
+
+Luego las cuentas del día y, al final, la «Tabla jornada por jornada».
+
+Dilo en palabras: con tantas jornadas,
+
+el taller produce tantas unidades y su resultado del día es tanto, en pesos.
+
+Para comparar, cambia solo el precio por unidad,
+
+de quince mil a dieciocho mil pesos,
+
+y vuelve a escribir tus tres números antes de mirar.
+
+Después compara tus números de antes y de después.
+
+Di qué cambió y qué quedó igual.
+
+El error más común es mezclar miles y pesos.
+
+Los montos van en pesos.
+
+Si tu ejercicio está en miles, divide por mil antes de comparar.
+
+Otro error: restar dos veces los materiales.
+
+El precio por unidad ya los descuenta.
+
+Quedó bien si dices cuántas jornadas,
+
+cuánto se produce y el resultado del día, en pesos, con tus números.
+
+Los videos de las demás pestañas están en «Videos de ayuda», arriba.
+
+Para volver a la Trayectoria, usa «Trayectoria 2027».
+
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.

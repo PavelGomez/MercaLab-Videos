@@ -1,0 +1,91 @@
+En este video aprendes a usar Fallas de mercado:
+
+qué pregunta responde cada panel, qué escribes, qué miras primero y cómo comparas.
+
+«Fallas de mercado» está en la barra del laboratorio.
+
+Tiene dos paneles: «Efectos sobre terceros» y «Bienes públicos».
+
+«Efectos sobre terceros» responde:
+
+¿por qué el mercado produce de más o de menos cuando hay
+
+costos o beneficios que nadie paga ni cobra?
+
+Arriba hay ejemplos.
+
+Aquí usamos «Taller y descargas».
+
+Escribes el mercado: a y b de la demanda, c y d de la oferta.
+
+Luego eliges si cada unidad le causa a un tercero
+
+un daño o un beneficio, y de cuánto.
+
+Activa «Resuelve primero».
+
+Escribe la cantidad sin medida,
+
+la cantidad eficiente y el bienestar que se pierde, y pulsa «Comprobar».
+
+Mira primero la leyenda del gráfico «Costo privado y costo social»:
+
+el costo de quien produce y el que suma el efecto sobre los demás.
+
+Dilo en palabras: cuánto se produce sin medida,
+
+cuánto convendría producir y cuánto se pierde, en pesos.
+
+Para comparar, carga «Huerto y apicultor»: el efecto es un beneficio, no un daño.
+
+Escribe tus números otra vez antes de mirar.
+
+«Bienes públicos» responde: si todos usan las mismas unidades,
+
+¿cuántas conviene pagar entre todos?
+
+Aquí usamos «Luces de una plaza».
+
+Escribes los tipos de usuarios: cuántos son,
+
+cuánto vale para cada uno la primera unidad y cuánto baja con cada una.
+
+Luego el costo por unidad, y si se puede dejar fuera a quien no paga.
+
+Con «Resuelve primero» activo,
+
+escribe la cantidad que conviene entre todos y la que
+
+saldría si cada uno decide por su cuenta.
+
+Después de «Comprobar», mira primero el gráfico «Suma vertical»:
+
+suma lo que vale cada unidad para todos los usuarios.
+
+Aquí va difuminado.
+
+Dilo en palabras: cuántas unidades convienen entre todos y
+
+cuántas saldrían si cada uno decide solo, con tus números.
+
+Para comparar, cambia solo la respuesta a «¿Se puede dejar fuera
+
+a quien no paga?», y vuelve a escribir tus números.
+
+El error más común es elegir «un beneficio» cuando el efecto es un daño, o al revés.
+
+Pregúntate quién sufre o recibe el efecto,
+
+y si ese tercero paga o cobra algo por él.
+
+Quedó bien si dices qué efecto hay y sobre quién,
+
+cuáles son las dos cantidades, y en qué unidad va cada número.
+
+Lo que sigue: el video «Empresa».
+
+Lo encuentras bajo el título de esa pestaña.
+
+Para volver a la Trayectoria, usa «Trayectoria 2027», arriba.
+
+Si llegaste desde un ciclo, vuelve a la pestaña de ese ciclo.
